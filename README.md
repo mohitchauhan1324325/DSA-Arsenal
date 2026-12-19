@@ -1,288 +1,200 @@
-<div align="center">
+# DSA Revision Sheet
 
-# ⚡ DSA Revision
+> A growing personal repository for revising data structures and algorithms through topic-wise concepts, patterns, and solved C++ problems.
 
-### `Learn → Practice → Recognize Patterns → Revise`
+The purpose of this repository is not only to store solutions. It is being developed as a revision-friendly collection that helps readers recognize patterns, select appropriate data structures, and understand solution approaches.
 
-A personal **Data Structures & Algorithms revision repository** containing important concepts, reusable templates, patterns, and solved problems.
+## What This Repository Contains
 
-</div>
+- Topic-wise DSA problems and C++ solutions
+- Common problem-solving patterns and techniques
+- README-based study notes for each major topic
+- Visual explanations of data structures and algorithms
+- Time and space complexity analysis
+- Interview-oriented notes and edge-case observations
+- Incomplete folders that are being populated gradually
 
----
+The repository is still actively growing. Some topics contain many solutions, while others currently contain basic notes or only a small number of problems.
 
-## 🎯 Purpose
+## Topics and Current Progress
 
-This repository is built for **DSA revision**, not just storing solutions.
+| Topic | Available content | Status |
+|---|---:|:---:|
+| [Arrays](./Arrays) | 19 C++ problems | In progress |
+| [Binary Search](./Binary-Search) | 18 C++ problems | In progress |
+| [Maths](./Maths) | 17 C++ problems | In progress |
+| [Heap / Priority Queue](./Heap-Priority-Queue) | 6 C++ problems | In progress |
+| [Trees](./Trees) | 5 C++ problems | In progress |
+| [Sorting](./Sorting) | 5 C++ problems | In progress |
+| [Strings](./Strings) | 4 C++ problems | In progress |
+| [Hashing](./Hashing) | 3 C++ problems | In progress |
+| [Dynamic Programming](./Dynamic-Programming) | 2 C++ problems | In progress |
+| [Graphs](./Graphs) | 1 C++ problem | Started |
+| [Greedy](./Greedy) | 1 C++ problem | Started |
+| [Linked List](./Linked-List) | 1 C++ problem | Started |
+| [Advanced](./Advanced) | Study notes | Planned |
+| [Backtracking](./Backtracking) | Study folder | Planned |
+| [Queue](./Queue) | Study folder | Planned |
+| [Stack](./Stack) | Study folder | Planned |
+| [Trie](./Trie) | Study folder | Planned |
 
-The goal is to maintain one place where I can quickly revise:
+**Status key:** `Started` indicates that work on the topic has begun, `In progress` indicates that solutions and notes are being added regularly, and `Planned` indicates that the folder will be developed further.
 
-- Important concepts
-- Common problem-solving patterns
-- Reusable code templates
-- Solved problems
-- Important observations and edge cases
-- Mistakes and approaches
+The repository currently contains **82 C++ solution files**.
 
-The focus is on **understanding patterns and being able to solve similar problems independently**.
+## Current Problem Areas
 
----
+### Arrays
+Sorting, searching, subarrays, prefix-related problems, duplicate values, matrix search, and Kadane-style problems.
 
-## 📚 Topics
-
-| # | Topic | Patterns / Concepts | Folder |
-|---|---|---|---|
-| 01 | 📦 Arrays | Prefix Sum, Two Pointers, Sliding Window, Kadane | [Arrays](./01-Arrays) |
-| 02 | 🔤 Strings | Frequency, Two Pointers, Sliding Window, String Manipulation | [Strings](./02-Strings) |
-| 03 | #️⃣ Hashing | Hash Map, Hash Set, Frequency Counting | [Hashing](./03-Hashing) |
-| 04 | 📚 Stack | Parentheses, Monotonic Stack, Next/Previous Element | [Stack](./04-Stack) |
-| 05 | 🚶 Queue | Queue, Deque, BFS, Monotonic Queue | [Queue](./05-Queue) |
-| 06 | 🔗 Linked List | Reversal, Fast & Slow Pointer, Merge, Cycle Detection | [Linked List](./06-Linked-List) |
-| 07 | 🔎 Binary Search | Basic Search, Boundaries, Search on Answer | [Binary Search](./07-Binary-Search) |
-| 08 | 🌳 Trees | DFS, BFS, Traversals, BST, LCA | [Trees](./08-Trees) |
-| 09 | ⛰️ Heap | Min/Max Heap, Top-K, K-Way Merge | [Heap](./09-Heap-Priority-Queue) |
-| 10 | ↩️ Backtracking | Subsets, Permutations, Combinations | [Backtracking](./10-Backtracking) |
-| 11 | 🌐 Graphs | BFS, DFS, Topological Sort, Shortest Path, DSU | [Graphs](./11-Graphs) |
-| 12 | 🎯 Greedy | Intervals, Sorting, Local Choices | [Greedy](./12-Greedy) |
-| 13 | 🧠 Dynamic Programming | 1D, 2D, Knapsack, LIS, Grid DP | [Dynamic Programming](./13-Dynamic-Programming) |
-| 14 | 🔤 Trie | Prefix Search, Word Search | [Trie](./14-Trie) |
-| 15 | ⚙️ Advanced | Segment Tree, Fenwick Tree, Advanced DSU | [Advanced](./15-Advanced) |
-
----
-
-## 🧩 Important Patterns
-
-These are the patterns I want to recognize quickly during problem solving.
-
-### Arrays / Strings
-
-- Two Pointers
-- Sliding Window
-- Prefix Sum
-- Difference Array
-- Kadane's Algorithm
-- Frequency Counting
-
-### Stack
-
-- Basic Stack
-- Parentheses
-- Monotonic Increasing Stack
-- Monotonic Decreasing Stack
-- Next Greater Element
-- Next Smaller Element
-- Previous Greater Element
-- Previous Smaller Element
-
-### Linked List
-
-- Fast & Slow Pointer
-- Reversal
-- Merge
-- Cycle Detection
-
-### Trees
-
-- DFS
-- BFS
-- Recursive Traversal
-- Iterative Traversal
-- BST
-- Lowest Common Ancestor
-
-### Graphs
-
-- BFS
-- DFS
-- Cycle Detection
-- Topological Sort
-- Shortest Path
-- Union Find / DSU
-
-### Backtracking
-
-- Subsets
-- Permutations
-- Combinations
-- Constraint Search
+### Binary Search
+Rotated arrays, search boundaries, matrices, kth elements, pair distance, allocation problems, and binary search on an answer.
 
 ### Dynamic Programming
+The 0/1 knapsack problem and subset-related DP problems.
 
-- 1D DP
-- 2D DP
-- Knapsack
-- LIS
-- Grid DP
-- String DP
+### Strings
+Anagrams, Roman numerals, nested parentheses, and string matching.
 
----
+### Hashing
+Subarray sums, symmetric pairs, and overlapping-pair problems.
 
-## ⚙️ Templates
+### Trees
+Maximum-depth problems using recursive and iterative approaches, including BFS and Morris traversal.
 
-Reusable templates for common patterns.
+### Graphs
+Shortest-path problems in a source-to-destination grid.
 
-```text
-Templates/
-├── Two Pointers
-├── Sliding Window
-├── Prefix Sum
-├── Binary Search
-├── Monotonic Stack
-├── BFS
-├── DFS
-├── Backtracking
-├── Heap
-├── DSU
-└── Dynamic Programming
-```
+### Greedy
+Ordering and greedy problems such as next permutation.
 
-Templates are used as a **starting point** and adapted according to the problem.
+### Heap / Priority Queue
+Job scheduling, intervals, meeting selection, weakest rows, and heap-based problems.
 
----
+### Maths
+Primes, divisors, GCD/LCM, palindrome numbers, digit processing, and string multiplication.
 
-## 🧪 Problems
+### Sorting
+Inversion counting, parity grouping, frequency sorting, and Manhattan-distance problems.
 
-Problems are organized according to their **topic and pattern**.
-
-Each problem should help answer:
-
-> **What pattern does this problem use?**
-
-For every important problem, keep:
-
-```text
-Problem
-├── Pattern
-├── Intuition
-├── Approach
-├── Complexity
-├── Code
-└── Important Edge Cases
-```
-
-Example:
-
-```text
-04-Stack/
-└── Monotonic-Stack/
-    ├── next-greater-element.cpp
-    ├── daily-temperatures.cpp
-    ├── largest-rectangle.cpp
-    └── sum-subarray-minimums.cpp
-```
-
-The purpose is not to collect hundreds of solutions.
-
-The purpose is to build a **small set of representative problems for each pattern** so that the pattern can be revised quickly.
-
----
-
-## 🧠 Problem-Solving Checklist
-
-Before looking at a solution:
-
-```text
-1. Understand the problem
-2. Check constraints
-3. Think of brute force
-4. Identify the pattern
-5. Choose the data structure
-6. Optimize
-7. Test edge cases
-8. Analyze Time & Space Complexity
-9. Code
-```
-
----
-
-## 🔁 Revision
-
-For every important problem:
-
-```text
-First Solve
-     ↓
-Understand the Pattern
-     ↓
-Write the Intuition
-     ↓
-Re-solve Without Looking
-     ↓
-Revise Later
-```
-
-When revising, focus on:
-
-- **Pattern**
-- **Core idea**
-- **Why the approach works**
-- **Template**
-- **Complexity**
-- **Common mistakes**
-
----
-
-## 📊 Progress
-
-| Topic | Status |
-|---|:---:|
-| Arrays | 🟡 |
-| Strings | 🟡 |
-| Hashing | 🟡 |
-| Stack | 🟡 |
-| Queue | 🟡 |
-| Linked List | 🔴 |
-| Binary Search | 🔴 |
-| Trees | 🔴 |
-| Heap | 🔴 |
-| Backtracking | 🟡 |
-| Graphs | 🔴 |
-| Greedy | 🔴 |
-| Dynamic Programming | 🔴 |
-| Trie | 🔴 |
-| Advanced | 🔴 |
-
-**🔴 Not Started · 🟡 In Progress · 🟢 Completed**
-
----
-
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 DSA/
-│
-├── 01-Arrays/
-├── 02-Strings/
-├── 03-Hashing/
-├── 04-Stack/
-├── 05-Queue/
-├── 06-Linked-List/
-├── 07-Binary-Search/
-├── 08-Trees/
-├── 09-Heap-Priority-Queue/
-├── 10-Backtracking/
-├── 11-Graphs/
-├── 12-Greedy/
-├── 13-Dynamic-Programming/
-├── 14-Trie/
-├── 15-Advanced/
-│
+├── Arrays/
+├── Backtracking/
+├── Binary-Search/
+├── Dynamic-Programming/
+├── Graphs/
+├── Greedy/
+├── Hashing/
+├── Heap-Priority-Queue/
+├── Linked-List/
+├── Maths/
+├── Queue/
+├── Sorting/
+├── Stack/
+├── Strings/
+├── Trees/
+├── Trie/
+├── Advanced/
 └── README.md
 ```
 
----
+Each topic folder contains a `README.md` that explains the topic's basics, structure, applications, complexity, and interview notes.
 
-## 🎯 Goal
+## How to Use This Repository
 
-Build the ability to look at a new problem and think:
+### 1. Choose a topic
+Select a data structure or algorithm from the topic table.
+
+### 2. Read the topic README
+Use the folder README to review the pattern and complexity first:
 
 ```text
-What is the pattern?
-        ↓
-What is the right data structure?
-        ↓
-Which template applies?
-        ↓
-How do I adapt it?
+Arrays/README.md
+Binary-Search/README.md
+Dynamic-Programming/README.md
 ```
 
-**Understand the pattern. Solve the problem. Revise it later.**
+### 3. Develop an approach before viewing the solution
+Follow these steps for each problem:
+
+1. Understand the problem and constraints.
+2. Write or describe a brute-force approach.
+3. Identify the relevant pattern or data structure.
+4. Estimate the time and space complexity.
+5. Implement the solution.
+6. Test edge cases.
+7. Compare the implementation with the repository solution.
+
+### 4. Compile and run a C++ file
+
+```powershell
+g++ ".\Arrays\Maximum_Product_Subarray.cpp" -o solution
+.\solution.exe
+```
+
+If `g++` is unavailable, the file can be run using a C++ compiler or extension in VS Code. Input and output formats may vary based on the individual implementation.
+
+## How a Problem Supports Revision
+
+Record the following details for every important problem:
+
+- **Pattern:** Two pointers, binary search, dynamic programming, graph traversal, and so on.
+- **Intuition:** Explain the approach in two or four lines.
+- **Brute force:** Document the initial or baseline method.
+- **Optimized approach:** Explain how the complexity was improved.
+- **Complexity:** State the time complexity and auxiliary space.
+- **Edge cases:** Empty input, duplicates, overflow, and boundaries.
+- **Mistakes:** Record common errors for future revision.
+
+## Revision Method
+
+```text
+View the problem
+      ↓
+Identify the pattern
+      ↓
+Solve it independently for 5–10 minutes
+      ↓
+Compare the code and complexity
+      ↓
+Solve it again without viewing the solution
+      ↓
+Review it again after one week
+```
+
+## How Content Is Organized
+
+- File names clearly describe the problem or concept.
+- Solutions are primarily written in C++.
+- Each topic folder acts as the main index for that area.
+- Notes and solutions are expanded gradually.
+- Folder and README names may change as the revision sheet becomes more structured.
+
+## Contributing
+
+You can:
+
+- Add new topic-wise solutions.
+- Improve an existing solution with a cleaner or more efficient implementation.
+- Improve README files with more examples, complexity details, and edge cases.
+- Fix duplicate or incorrect files.
+- Add concise revision notes for new patterns.
+
+## Goal
+
+The goal is not to build only a large collection of DSA solutions. The goal is to build a strong revision system:
+
+```text
+Recognize the pattern
+        ↓
+Choose the right data structure
+        ↓
+Apply a reusable template
+        ↓
+Explain the complexity
+        ↓
+Solve a similar problem independently
+```
